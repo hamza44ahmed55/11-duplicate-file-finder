@@ -14,7 +14,7 @@ photos into a few reads instead of millions, and it is the same trick any backup
 deduplication tool uses, so the shape of the answer is worth knowing even if you
 never run this one.
 
-Live page: *(added once the page is serving)*
+Live page: https://hamza44ahmed55.github.io/11-duplicate-file-finder/
 
 ## What it does
 
